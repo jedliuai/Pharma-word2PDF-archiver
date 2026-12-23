@@ -1,5 +1,5 @@
 
-# RY-word2PDF-archiver · 文档归档助手
+# Pharma-word2PDF-archiver · 文档归档助手
 
 **同事发来一整包 Word，你需要交出去一包能打开的 PDF。拖进来，点一下，剩下的交给它。**
 
@@ -168,5 +168,5 @@ MIT License · [原项目](https://github.com/jedliuai/wps-batch-pdf-converter)
 ---
 
 <!-- jedliuai-footer -->
-由 [Jed杰德](https://jedliuai.com/) 维护 · 用 AI 重构工作、生活与创作。<br />
-这个项目在我网站上的介绍：[jedliuai.com/lab/word2pdf-archiver](https://jedliuai.com/lab/word2pdf-archiver/)
+由 **[杰德Jed](https://jedliuai.com/)**（Jed Liu）维护 · 用 AI 重构工作、生活与创作。<br />
+[这个项目的介绍](https://jedliuai.com/lab/word2pdf-archiver/) · [全部开源项目](https://jedliuai.com/open-source/) · [GitHub](https://github.com/jedliuai) · [YouTube](https://www.youtube.com/@jedliuai)
